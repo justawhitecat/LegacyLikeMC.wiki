@@ -1,4 +1,4 @@
 Explore the wiki:
 
-* How to install
+* [Installation](https://github.com/justawhitecat/LegacyLikeMC/wiki/Installation)
 * FAQ
